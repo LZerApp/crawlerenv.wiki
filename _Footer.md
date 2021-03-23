@@ -1,2 +1,2 @@
 
-Copyright © 2021 - present Hsins (Hsin-Hsiang, Peng).
+Copyright © 2021 - present Hsins.
