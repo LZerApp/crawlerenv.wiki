@@ -16,9 +16,9 @@
 
 ## 實作細節
 
-<p align"center">
+<div align="center">
 
 `須按照順序閱讀`
 
-</p.
+</div>
 
