@@ -3,4 +3,4 @@
 
 ## 學習資源
 
-- [The Flask Mega Tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world): 由 Flask 暢銷書籍 [《Flask Web Development: Developing Web Applications with Python》] (https://www.oreilly.com/library/view/flask-web-development/9781491991725/) 的作者 [Miguel Grinberg](https://github.com/miguelgrinberg) 所撰寫的系列教學文章
+- [The Flask Mega Tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world): 由 Flask 暢銷書籍 [《Flask Web Development: Developing Web Applications with Python》](https://www.oreilly.com/library/view/flask-web-development/9781491991725/) 的作者 [Miguel Grinberg](https://github.com/miguelgrinberg) 所撰寫的系列教學文章
