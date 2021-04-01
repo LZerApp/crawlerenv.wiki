@@ -9,3 +9,7 @@
 因此猜測可能為上一個selenium的page還佔據著資源
 將linode重新reboot一次後便恢復正常
 而其發生原因為chrome.close()要改成chrome.quit()才能達到完全關閉的效果
+參考網址：
+https://www.lizenghai.com/archives/1016.html
+https://www.itread01.com/content/1547168654.html
+https://medium.com/hungys-blog/clear-linux-memory-cache-manually-90bec95ea003
