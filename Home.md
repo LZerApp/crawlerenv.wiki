@@ -16,6 +16,7 @@
 <details><summary><bold>線上資源</bold></summary>
 
 - [Miguelgrin Berg's Blog | The Flask Mega Tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
+- [思誠之道](http://www.bjhee.com/tags/flask/)
 - [Hackers and Slackers | Build Flask Apps](https://hackersandslackers.com/series/build-flask-apps/)
 
 </details>
